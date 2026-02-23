@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://funoffroad-airterjun.com/</loc>
+    <lastmod>2025-02-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1433086966358-54859d0ed716?q=80&amp;w=1200</image:loc>
+      <image:title>Air Terjun Tersembunyi di Bogor — Fun Offroad Adventure</image:title>
+      <image:caption>Wisata Offroad Jeep ke Air Terjun Privat di Bogor, Jawa Barat</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog 1 -->
+  <url>
+    <loc>https://funoffroad-airterjun.com/blog-detail-1.html</loc>
+    <lastmod>2025-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog 2 -->
+  <url>
+    <loc>https://funoffroad-airterjun.com/blog-detail-2.html</loc>
+    <lastmod>2025-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog 3 -->
+  <url>
+    <loc>https://funoffroad-airterjun.com/blog-detail-3.html</loc>
+    <lastmod>2025-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog 4 -->
+  <url>
+    <loc>https://funoffroad-airterjun.com/blog-detail-4.html</loc>
+    <lastmod>2025-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog 5 -->
+  <url>
+    <loc>https://funoffroad-airterjun.com/blog-detail-5.html</loc>
+    <lastmod>2025-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog 6 -->
+  <url>
+    <loc>https://funoffroad-airterjun.com/blog-detail-6.html</loc>
+    <lastmod>2025-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog 7 -->
+  <url>
+    <loc>https://funoffroad-airterjun.com/blog-detail-7.html</loc>
+    <lastmod>2025-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
